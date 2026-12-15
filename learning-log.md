@@ -1,0 +1,6 @@
+# Learning Log
+
+| Tanggal | Dikerjakan | Dipelajari | Pertanyaan Terbuka |
+| :--- | :--- | :--- | :--- |
+| 2026-12-12 | Riset desk tentang Rich's (profil, produk, kompetitor, konsumen); menyusun knowledge base di folder 01, 02, 03, 06 + glossary | Rich's = penemu non-dairy whip topping (1945); pabrik Cikande jadi hub ekspor Asia; pesaing kuat Puratos Ambiante (UHT suhu ruang); keputusan beli baker didorong stabilitas, cost-in-use, halal | Kontribusi penjualan per kategori/kanal? Hero SKU? Data market share internal? Tahun berdirinya PT Rich Products Indonesia? |
+| 2026-12-12 | Riset mendalam plant-based liquid whipping cream (food science → aplikasi → perspektif konsumen); menambahkan 2 dokumen teknis-komersial di folder 02 + memperluas glossary | Kinerja krim nabati ditentukan kurva SFC lemak laurat (HPKO), polimorf kristal $\beta'$, competitive protein displacement (Polysorbate 60 vs sodium caseinate), dan partial coalescence; banyak komplain pelanggan adalah masalah handling/suhu; ada paradoks label "non-dairy" vs "vegan" (caseinate) dan keluhan konsumen soal rasa waxy/*enek* vs tren less-sweet Korea/Jepang | Komposisi pasti, % lemak, overrun, & status alergen/vegan per SKU Rich's Indonesia? Data blind taste test internal vs Ambiante/Ever-Whip/Anchor? |
